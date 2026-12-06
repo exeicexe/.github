@@ -1,2 +1,2 @@
-# Hi I'm Ahmed, Software Engineer. ᓚᘏᗢ
+# Hi I'm Ahmed, Software Engineer. 💬
 <img src="https://raw.githubusercontent.com/exeicexe/.github/refs/heads/main/profile/DSC1.jpg"/>
