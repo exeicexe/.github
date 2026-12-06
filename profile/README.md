@@ -1,2 +1,2 @@
 # 💬 Hi I'm Ahmed, Software Engineer. 
-<img src="/.github/profile/DSC1.jpg"/>
+<img src="./DSC1.jpg"/>
