@@ -1,1 +1,1 @@
-<img src="./profile/DSC1.jpg"/>
+<img src="https://raw.githubusercontent.com/exeicexe/.github/refs/heads/main/profile/DSC1.jpg"/>
