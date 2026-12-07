@@ -4,10 +4,10 @@
 
 ## 💬 LANGUAGES
 
--- JaveScrpit / TypeScrpit
--- Python
--- Dart
--- Java
+- ### JaveScrpit / TypeScrpit
+- ### Python
+- ### Dart
+- ### Java
 
 <img src="https://raw.githubusercontent.com/exeicexe/.github/refs/heads/main/profile/assets/js.png" height="75"/><img src="https://raw.githubusercontent.com/exeicexe/.github/refs/heads/main/profile/assets/python.png" height="75"/><img src="https://raw.githubusercontent.com/exeicexe/.github/refs/heads/main/profile/assets/dart.png" height="75"/><img src="https://raw.githubusercontent.com/exeicexe/.github/refs/heads/main/profile/assets/java.png" height="75"/>
 
