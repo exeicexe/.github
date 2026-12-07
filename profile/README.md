@@ -12,7 +12,7 @@
 
 ## 💬 Backend Development
 
-<img src="https://raw.githubusercontent.com/exeicexe/.github/refs/heads/main/profile/assets/express.png" height="75"/><img src="https://raw.githubusercontent.com/exeicexe/.github/refs/heads/main/profile/assets/fastapi.png" height="75"/><img src="https://raw.githubusercontent.com/exeicexe/.github/refs/heads/main/profile/assets/kafka.png" height="75"/>
+<img src="https://raw.githubusercontent.com/exeicexe/.github/refs/heads/main/profile/assets/nodejs.png" height="75"/><img src="https://raw.githubusercontent.com/exeicexe/.github/refs/heads/main/profile/assets/express.png" height="75"/><img src="https://raw.githubusercontent.com/exeicexe/.github/refs/heads/main/profile/assets/fastapi.png" height="75"/><img src="https://raw.githubusercontent.com/exeicexe/.github/refs/heads/main/profile/assets/kafka.png" height="75"/>
 
 ## 💬 Frontend Development
 
